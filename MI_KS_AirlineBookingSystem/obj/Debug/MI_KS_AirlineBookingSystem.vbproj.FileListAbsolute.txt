@@ -1,0 +1,66 @@
+c:\users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\bin\Debug\MI_KS_AirlineBookingSystem.exe.config
+c:\users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\bin\Debug\MI_KS_AirlineBookingSystem.exe
+c:\users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\bin\Debug\MI_KS_AirlineBookingSystem.pdb
+c:\users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\bin\Debug\MI_KS_AirlineBookingSystem.xml
+c:\users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Main_Menu.resources
+c:\users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Resources.resources
+c:\users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Splash_Screen.resources
+c:\users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.vbproj.GenerateResource.Cache
+c:\users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.exe
+c:\users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.xml
+c:\users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.pdb
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\bin\Debug\mysql.data.dll
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.vbprojResolveAssemblyReference.cache
+C:\Users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Login.resources
+C:\Users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.addemployee.resources
+C:\Users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.addaccount.resources
+C:\Users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Sources.resources
+C:\Users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Flights.resources
+C:\Users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Destination.resources
+C:\Users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Planes.resources
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.BuyTicket.resources
+C:\Users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.transaction.resources
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.PavoidPlease.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\bin\Debug\MI_KS_AirlineBookingSystem.exe.config
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.exe
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.xml
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.pdb
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\bin\Debug\MI_KS_AirlineBookingSystem.exe
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\bin\Debug\MI_KS_AirlineBookingSystem.pdb
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\bin\Debug\MI_KS_AirlineBookingSystem.xml
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\bin\Debug\mysql.data.dll
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.vbprojResolveAssemblyReference.cache
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.addaccount.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.addemployee.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.BuyTicket.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Destination.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Flights.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Login.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Main_Menu.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Resources.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.PavoidPlease.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Planes.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Sources.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Splash_Screen.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.transaction.resources
+C:\Users\marki\Desktop\Case\PROJECT AIRPLANE\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.vbproj.GenerateResource.Cache
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.TicketPrinting.resources
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.TicketCancellation.resources
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\bin\Debug\MI_KS_AirlineBookingSystem.exe.manifest
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\bin\Debug\MI_KS_AirlineBookingSystem.application
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.exe.manifest
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.application
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.vbproj.ResolveComReference.cache
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.receiptpreview.resources
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.TicketStatusForm.resources
+C:\Users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.Passengers.resources
+C:\Users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.TicketPreview.resources
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.More.resources
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.reporting.resources
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\RdlCompile.cache
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\RdlCompile.compiled
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.SALESReporting.resources
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.ChooseReport.resources
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.AboutUs.resources
+C:\Users\marki\documents\visual studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.WebBrowsing.resources
+C:\Users\marki\Documents\Visual Studio 2012\Projects\MI_KS_AirlineBookingSystem\MI_KS_AirlineBookingSystem\obj\Debug\MI_KS_AirlineBookingSystem.PaymentRecords.resources

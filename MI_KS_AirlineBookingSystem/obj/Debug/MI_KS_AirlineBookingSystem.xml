@@ -1,0 +1,508 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+MI_KS_AirlineBookingSystem
+</name>
+</assembly>
+<members>
+<member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources._3d_render_abstract_geometry_wallpaper_preview">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.add">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.add_user__1_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.add1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.airplane">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.airplane_flight">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.arrow">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.barcode">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.bg2">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.bglogin">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.bill">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.cancell">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.cancellation">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.check">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.check__1_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.checklist">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.cross">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.customer_info">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.customer_info1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.customer_info2">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.customer_informatiuon">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.delete">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.delete1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.document">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.dollar">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.edit">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.export">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.forward">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.HD_wallpaper_blue_purple_tunnel_triangle_geometric_shapes_abstract">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.HD_wallpaper_blue_purple_waves_shapes_gradient_abstract">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.health_check">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.home">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.home__1_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.home__2_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.home__3_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.info">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.information">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.information1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.istockphoto_615422292_170667a">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.lines">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.list">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.lock">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.loginlock">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.logintao">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.logintao2">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.logintao21">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.logout">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.MainMenuSideBG">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.map">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.menu">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.minus_button">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.more">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.more__1_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.more__2_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.more__3_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.more__4_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.more__5_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.more__5_1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.neww">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.newww">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.notes">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.padlock">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.pass">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.passengerinfo">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.payicon">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.placeholder">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.placeholder1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.plane__1_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.plane__2_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.plane__2_1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.plane__3_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.plane__4_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.plane__4_1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.plane_flight">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.plane_ticket">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.plane_ticket1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.planetkt">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.plus">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.pngegg">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.problem_solving">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.proceed">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.proceed2">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.proceed3">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.profile">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.reciept">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.refresh">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.refresh__1_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.refresh__2_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.refresh1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.release">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.releasing">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.reload">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.repeatnew">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.repnew">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.repnew1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.right_arrow__1_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.sample_barcode">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.search">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.search__1_">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.share">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.shortcut_script_app">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.small_splash">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.Splash_BG">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.ticket_flight">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.tkt">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.transaction">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.transaction2">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.travel">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.UrbanGeometric_Preview_02">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.user">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.wallet">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.world_wide_web">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:MI_KS_AirlineBookingSystem.My.Resources.Resources.Your_paragraph_text">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="T:MI_KS_AirlineBookingSystem.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="T:MI_KS_AirlineBookingSystem.DataSet2.dtSalesReportDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:MI_KS_AirlineBookingSystem.DataSet2.dtSalesReportRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:MI_KS_AirlineBookingSystem.DataSet2.dtSalesReportRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:MI_KS_AirlineBookingSystem.DataSet2">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:MI_KS_AirlineBookingSystem.DataSet1.dtFlightTicketsDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:MI_KS_AirlineBookingSystem.DataSet1.dtFlightTicketsRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:MI_KS_AirlineBookingSystem.DataSet1.dtFlightTicketsRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:MI_KS_AirlineBookingSystem.DataSet1">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+</members>
+</doc>

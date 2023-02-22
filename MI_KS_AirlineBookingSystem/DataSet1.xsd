@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1" msprop:Generator_UserDSName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="dtFlightTickets" msprop:Generator_TableClassName="dtFlightTicketsDataTable" msprop:Generator_TableVarName="tabledtFlightTickets" msprop:Generator_RowChangedName="dtFlightTicketsRowChanged" msprop:Generator_TablePropName="dtFlightTickets" msprop:Generator_RowDeletingName="dtFlightTicketsRowDeleting" msprop:Generator_RowChangingName="dtFlightTicketsRowChanging" msprop:Generator_RowEvHandlerName="dtFlightTicketsRowChangeEventHandler" msprop:Generator_RowDeletedName="dtFlightTicketsRowDeleted" msprop:Generator_RowClassName="dtFlightTicketsRow" msprop:Generator_UserTableName="dtFlightTickets" msprop:Generator_RowEvArgName="dtFlightTicketsRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TKT_ID" msprop:Generator_ColumnVarNameInTable="columnTKT_ID" msprop:Generator_ColumnPropNameInRow="TKT_ID" msprop:Generator_ColumnPropNameInTable="TKT_IDColumn" msprop:Generator_UserColumnName="TKT_ID" type="xs:string" minOccurs="0" />
+              <xs:element name="Passenger_Name" msprop:Generator_ColumnVarNameInTable="columnPassenger_Name" msprop:Generator_ColumnPropNameInRow="Passenger_Name" msprop:Generator_ColumnPropNameInTable="Passenger_NameColumn" msprop:Generator_UserColumnName="Passenger_Name" type="xs:string" minOccurs="0" />
+              <xs:element name="Pnr_Passport_Num" msprop:Generator_ColumnVarNameInTable="columnPnr_Passport_Num" msprop:Generator_ColumnPropNameInRow="Pnr_Passport_Num" msprop:Generator_ColumnPropNameInTable="Pnr_Passport_NumColumn" msprop:Generator_UserColumnName="Pnr_Passport_Num" type="xs:string" minOccurs="0" />
+              <xs:element name="Pnr_Nationality" msprop:Generator_ColumnVarNameInTable="columnPnr_Nationality" msprop:Generator_ColumnPropNameInRow="Pnr_Nationality" msprop:Generator_ColumnPropNameInTable="Pnr_NationalityColumn" msprop:Generator_UserColumnName="Pnr_Nationality" type="xs:string" minOccurs="0" />
+              <xs:element name="Tkt_ReleaseCancel_Status" msprop:Generator_ColumnVarNameInTable="columnTkt_ReleaseCancel_Status" msprop:Generator_ColumnPropNameInRow="Tkt_ReleaseCancel_Status" msprop:Generator_ColumnPropNameInTable="Tkt_ReleaseCancel_StatusColumn" msprop:Generator_UserColumnName="Tkt_ReleaseCancel_Status" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

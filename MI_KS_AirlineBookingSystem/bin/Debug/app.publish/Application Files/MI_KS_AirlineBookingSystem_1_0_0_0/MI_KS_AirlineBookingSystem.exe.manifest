@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="MI_KS_AirlineBookingSystem.exe" version="1.0.0.0" publicKeyToken="a8cf58ce8d4c058d" language="neutral" processorArchitecture="msil" type="win32" />
+  <description asmv2:iconFile="plane.ico" xmlns="urn:schemas-microsoft-com:asm.v1" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="MI_KS_AirlineBookingSystem" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="MI_KS_AirlineBookingSystem.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the 
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward 
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="MI_KS_AirlineBookingSystem.exe" size="7842816">
+      <assemblyIdentity name="MI_KS_AirlineBookingSystem" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>O1pvxS0/E7qpwsR8/Bi9GYTvS/TYBAWJJfIYmRX5cFo=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="mysql.data.dll" size="307200">
+      <assemblyIdentity name="MySql.Data" version="6.0.3.0" publicKeyToken="C5687FC88969C44D" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>IVa/4yLHwuBlEu/0UcW/N7epr0whShNzjZ9SLAuex2I=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="MI_KS_AirlineBookingSystem.exe.config" size="186">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>h0UeIdteCM29dGVw07LmHp593fPbh0IN11GyN3f2uRA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="plane.ico" size="4286">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>4c3NhOzzO8mrhKFK6E2SPvZuBKmKRlocPr+Y+/ZYsnc=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=AORUS-ENGINE\marki" issuerKeyHash="f1fb7cf0bc8ce19184d921cfa5999641f8ed0cf5" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>VuOmkyrl3vo3FvqMI9VVQCgc2qMcxQ4oMrhaggmEKi4=</DigestValue></Reference></SignedInfo><SignatureValue>zGWaxSaDRPlOaDYHeq1kprVzqv4t1tUKn01zWSnMM/1P8ndqV+Om5KRHhb1+ek6lU40Se7ctHtuVLd/DSsxzRzOIbJIznJdJ9cOrLbsVLQTvKRmWyc7yMFAAe7wF3ou2xBGCMw9h2EB+QZIvlz36akPIfrlvBqV10nYb5Ynx108=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>8dQTBueLoRD66OGy4F24d+KwwwEvgtGcppJ6PNYzlF2dQ0+MaXo+9VhafL0Kk0ienams8vHatOn/9rElmT21lFDX6vjC+eF6gOuGcEf7iV+BHC8wnARhc0JG+SFOEX39LuCLim1idHBQZZubAM7AuV5LWSQbc/6O1vk1hqHb1Ak=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="2e2a8409825ab832280ec51ca3da1c284055d5238cfa1637fadee52a93a6e356" Description="" Url=""><as:assemblyIdentity name="MI_KS_AirlineBookingSystem.exe" version="1.0.0.0" publicKeyToken="a8cf58ce8d4c058d" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=AORUS-ENGINE\marki</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>D2xS+Z7phaDVlR5rSu7YjzuUR6js4+A3YAm7k30s2XU=</DigestValue></Reference></SignedInfo><SignatureValue>Tb6pEnjGRwGuQgbZ7lsC0RffOcRJ6xR87qBPkyYgNQvezTnilxwCzrbptw35z5pkwbWgIb5OGsImOH+Hy/joeMCrB9pUKumisRBiy0hW5JpiwN7RLfzmY33Kk1QxNZBxcApwqzDpgS5CxNe6l2/nGULvZsTjznveeZ+rswG2nE8=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>8dQTBueLoRD66OGy4F24d+KwwwEvgtGcppJ6PNYzlF2dQ0+MaXo+9VhafL0Kk0ienams8vHatOn/9rElmT21lFDX6vjC+eF6gOuGcEf7iV+BHC8wnARhc0JG+SFOEX39LuCLim1idHBQZZubAM7AuV5LWSQbc/6O1vk1hqHb1Ak=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB4TCCAUqgAwIBAgIQPokuBLT/0b1HFccgmE0/ODANBgkqhkiG9w0BAQsFADAvMS0wKwYDVQQDHiQAQQBPAFIAVQBTAC0ARQBOAEcASQBOAEUAXABtAGEAcgBrAGkwHhcNMjMwMjA0MTIwNDM1WhcNMjQwMjA0MTgwNDM1WjAvMS0wKwYDVQQDHiQAQQBPAFIAVQBTAC0ARQBOAEcASQBOAEUAXABtAGEAcgBrAGkwgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBAPHUEwbni6EQ+ujhsuBduHfisMMBL4LRnKaSejzWM5RdnUNPjGl6PvVYWny9CpNInp2prPLx2rTp//axJZk9tZRQ1+r4wvnheoDrhnBH+4lfgRwvMJwEYXNCRvkhThF9/S7gi4ptYnRwUGWbmwDOwLleS1kkG3P+jtb5NYah29QJAgMBAAEwDQYJKoZIhvcNAQELBQADgYEASGNFkD59x1/DHPaPUL9j6kCmjAPFRbFwz46bg5eJTm75GIIpVfMiPghqi2pTrJOwZnXhV4m5c8i7yO22g8AV7hpQ63ANPXfpIJqbzN3M1gMEExqH74fpuofoHQKx6Em3bfr/pzZL/PsCxDtBDKEEhLBcrc6pBaYlaYYntur0dsA=</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>

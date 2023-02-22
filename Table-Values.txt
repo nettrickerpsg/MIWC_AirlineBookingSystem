@@ -1,0 +1,70 @@
+Employee
+
+INSERT INTO tblemployee VALUES 
+('EMP000002','Poblete','Angela','Betta','Jr','Betta@gmail.com','09234567564','1 Purisma','Sanfernando','Pampanga','Philippines','Reservationist'),
+('EMP000003','Baldonado','Darryl','Di Magulangan','Sr','Dara@gmail.com','09234567561','2 calye','Sanfernando','Pampanga','Philippines','Head Reservationist'),
+('EMP000004','Dugo','Danilo Mae','Di Mautusan','Jr','Danilo@gmail.com','09234567569','3 Purisma','Calulut','Pampanga','Philippines','Customer Service'),
+('EMP000005','Di Maganda','Linda','Di Maunahan','','Lin@gmail.com','09234567589','4 Purisma','Sindalan','Pampanga','Philippines','Flight Manager'),
+('EMP000006','Cruz','Ivan','Pogi','Jr','Pogiako@gmail.com','09234567513','1 Purisma','Magliman','Pampanga','Philippines','Check-in Agent')
+
+Log in
+
+INSERT INTO tbllogcred VALUES 
+('ACC000002','EMP000002','reserv','1234'),
+('ACC000003','EMP000003','head','1234'),
+('ACC000004','EMP000004','customer','1234'),
+('ACC000005','EMP000005','flight','1234'),
+('ACC000006','EMP000006','Check','1234')
+
+plane
+
+INSERT INTO tblplane VALUES 
+('PLN000001','AIRBUS A320','100','100','Available'),
+('PLN000002','MCDONNELL DOUGLAS DC-10','50','50','Available'),
+('PLN000003','SIKORSKY S-76','30','60','Available'),
+('PLN000004','GULFSTREAM G650','60','70','Available'),
+('PLN000005','CESSNA 172','40','70','Available')
+
+Source
+
+INSERT INTO tblsources VALUES 
+('SOR000001','PHILIPPINES','Manila','Manila@gmaiil.com','Available'),
+('SOR000002','QATAR','Doha','Doha@gmail.com','Available'),
+('SOR000003','JAPAN','Tokyo','Tokyo@gmail.com','Available'),
+('SOR000004','KOREA','Seoul','Seoul@gmail.com','Available'),
+('SOR000005','CHINA','Beijing','Beijing@gmail.com','Available')
+
+Destination
+
+INSERT INTO tbldestination VALUES 
+('DES000001','PHILIPPINES','Manila','Manila@gmaiil.com','Available'),
+('DES000002','QATAR','Doha','Doha@gmail.com','Available'),
+('DES000003','JAPAN','Tokyo','Tokyo@gmail.com','Available'),
+('DES000004','KOREA','Seoul','Seoul@gmail.com','Available'),
+('DES000005','CHINA','Beijing','Beijing@gmail.com','Available')
+
+Flight
+
+INSERT INTO tblflight VALUES 
+('FLHT000001','SOR000001','DES000001','PLN000001','100 KM','2/14/2023','12:00 AM','2/15/2023','12:00 PM','50','50','2000.00','1000.00','SCHEDULED'),
+('FLHT000002','SOR000002','DES000002','PLN000002','150 KM','2/15/2023','1:00 AM','2/16/2023','1:00 PM','45','45','3000.00','2500.00','DEPARTED'),
+('FLHT000003','SOR000003','DES000003','PLN000003','200 KM','2/16/2023','4:00 AM','2/17/2023','6:00 PM','20','50','4000.00','2900.00','IN FLIGHT'),
+('FLHT000004','SOR000004','DES000004','PLN000004','250 KM','2/18/2023','6:00 AM','2/20/2023','1:00 PM','55','65','5000.00','3500.00','CANCELLED'),
+('FLHT000005','SOR000005','DES000005','PLN000005','275 KM','2/20/2023','6:00 PM','2/23/2023','6:00 PM','35','60','11000.00','9500.00','ARRIVED')
+
+Customer
+
+INSERT INTO tblcustomer VALUES 
+('CUS000001','Palito','Pakito','Pasito','Jr','Male','pakito@gmail.com','0123213443','10 Narra St','Bacolor','Pampanga','Philippines'),
+('CUS000002','Palita','Pakita','Pasita','','Female','pakita@gmail.com','0123213449','10 Narra St','Bacolor','Pampanga','Philippines'),
+('CUS000003','Raul','Raulo','Si','','Male','raul@gmail.com','0123213419','109 Daisy St','Sanfernando','Pampanga','Philippines'),
+('CUS000004','Agamoto','Marites','Kalaboso','','Female','marites@gmail.com','0123213454','56 Navy Rd','Mabalacat','Pampanga','Philippines'),
+('CUS000005','Di Mautakan','Ronilo Mae','Tiodoro','Sr','Male','ron@gmail.com','01232134231','61 Guilire Ave','Angeles','Pampanga','Philippines')
+
+
+
+
+
+
+
+

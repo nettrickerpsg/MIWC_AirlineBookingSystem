@@ -1,0 +1,625 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{224ED9DA-47A9-48CD-BD67-3F8DD9DC8061}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>MI_KS_AirlineBookingSystem.My.MyApplication</StartupObject>
+    <RootNamespace>MI_KS_AirlineBookingSystem</RootNamespace>
+    <AssemblyName>MI_KS_AirlineBookingSystem</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>C:\Users\marki\Downloads\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>1</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>MI_KS_AirlineBookingSystem.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>MI_KS_AirlineBookingSystem.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>plane.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>363A0F707E5DFF95194ED0A0A1C763E5ADD063E3</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>MI_KS_AirlineBookingSystem_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=11.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.VisualBasic.PowerPacks.Vs, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="mysql.data, Version=8.0.32.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\MySQL  Connector Version 6.0.3\mysql.data.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AboutUs.Designer.vb">
+      <DependentUpon>AboutUs.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AboutUs.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="addaccount.Designer.vb">
+      <DependentUpon>addaccount.vb</DependentUpon>
+    </Compile>
+    <Compile Include="addaccount.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="addemployee.Designer.vb">
+      <DependentUpon>addemployee.vb</DependentUpon>
+    </Compile>
+    <Compile Include="addemployee.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BuyTicket.Designer.vb">
+      <DependentUpon>BuyTicket.vb</DependentUpon>
+    </Compile>
+    <Compile Include="BuyTicket.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChooseReport.Designer.vb">
+      <DependentUpon>ChooseReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ChooseReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Connection_Module.vb" />
+    <Compile Include="DataSet1.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet1.vb">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet2.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Destination.Designer.vb">
+      <DependentUpon>Destination.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Destination.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Flights.Designer.vb">
+      <DependentUpon>Flights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Flights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.vb">
+      <DependentUpon>Login.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Login.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main_Menu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main_Menu.Designer.vb">
+      <DependentUpon>Main_Menu.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="More.Designer.vb">
+      <DependentUpon>More.vb</DependentUpon>
+    </Compile>
+    <Compile Include="More.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Passengers.Designer.vb">
+      <DependentUpon>Passengers.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Passengers.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PavoidPlease.Designer.vb">
+      <DependentUpon>PavoidPlease.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PavoidPlease.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PaymentRecords.Designer.vb">
+      <DependentUpon>PaymentRecords.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentRecords.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Planes.designer.vb">
+      <DependentUpon>Planes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Planes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="receiptpreview.Designer.vb">
+      <DependentUpon>receiptpreview.vb</DependentUpon>
+    </Compile>
+    <Compile Include="receiptpreview.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="reporting.Designer.vb">
+      <DependentUpon>reporting.vb</DependentUpon>
+    </Compile>
+    <Compile Include="reporting.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SALESReporting.Designer.vb">
+      <DependentUpon>SALESReporting.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SALESReporting.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sources.Designer.vb">
+      <DependentUpon>Sources.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Sources.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Splash_Screen.Designer.vb">
+      <DependentUpon>Splash_Screen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Splash_Screen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TicketCancellation.Designer.vb">
+      <DependentUpon>TicketCancellation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TicketCancellation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TicketPreview.Designer.vb">
+      <DependentUpon>TicketPreview.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TicketPreview.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TicketPrinting.Designer.vb">
+      <DependentUpon>TicketPrinting.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TicketPrinting.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TicketStatusForm.Designer.vb">
+      <DependentUpon>TicketStatusForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TicketStatusForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="transaction.Designer.vb">
+      <DependentUpon>transaction.vb</DependentUpon>
+    </Compile>
+    <Compile Include="transaction.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WebBrowsing.Designer.vb">
+      <DependentUpon>WebBrowsing.vb</DependentUpon>
+    </Compile>
+    <Compile Include="WebBrowsing.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AboutUs.resx">
+      <DependentUpon>AboutUs.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="addaccount.resx">
+      <DependentUpon>addaccount.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="addemployee.resx">
+      <DependentUpon>addemployee.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BuyTicket.resx">
+      <DependentUpon>BuyTicket.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChooseReport.resx">
+      <DependentUpon>ChooseReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Destination.resx">
+      <DependentUpon>Destination.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Flights.resx">
+      <DependentUpon>Flights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main_Menu.resx">
+      <DependentUpon>Main_Menu.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="More.resx">
+      <DependentUpon>More.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Passengers.resx">
+      <DependentUpon>Passengers.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PavoidPlease.resx">
+      <DependentUpon>PavoidPlease.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PaymentRecords.resx">
+      <DependentUpon>PaymentRecords.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Planes.resx">
+      <DependentUpon>Planes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="receiptpreview.resx">
+      <DependentUpon>receiptpreview.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportFlightTicket.rdlc" />
+    <EmbeddedResource Include="reporting.resx">
+      <DependentUpon>reporting.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportSalesReport.rdlc" />
+    <EmbeddedResource Include="SALESReporting.resx">
+      <DependentUpon>SALESReporting.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sources.resx">
+      <DependentUpon>Sources.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Splash_Screen.resx">
+      <DependentUpon>Splash_Screen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TicketCancellation.resx">
+      <DependentUpon>TicketCancellation.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TicketPreview.resx">
+      <DependentUpon>TicketPreview.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TicketPrinting.resx">
+      <DependentUpon>TicketPrinting.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TicketStatusForm.resx">
+      <DependentUpon>TicketStatusForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="transaction.resx">
+      <DependentUpon>transaction.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WebBrowsing.resx">
+      <DependentUpon>WebBrowsing.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DataSet1.xsc">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet1.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="DataSet1.xss">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet2.xsc">
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet2.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet2.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="DataSet2.xss">
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="MI_KS_AirlineBookingSystem_TemporaryKey.pfx" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Splash_BG.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MainMenuSideBG.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\istockphoto-615422292-170667a.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngegg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\top-view-photo-white-airplane-model-isolated-pastel-blue-background-with-copyspace_352249-4368.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\istockphoto-1093711864-170667a.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\high-detailed-white-plane-3d-rendering-blue-background-airplane-take-off-airline-concept_63135-4804-removebg-preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add-user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add-user %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngwing.com.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Dark-blue-and-yellow-abstract-design-geometric-background-shape-vector.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\UrbanGeometric_Preview_02.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\profile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\padlock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logintao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loginlock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logintao2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logintao21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bglogin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="plane.ico" />
+    <None Include="Resources\placeholder1.png" />
+    <None Include="Resources\placeholder.png" />
+    <None Include="Resources\plane %284%291.png" />
+    <None Include="Resources\plane %284%29.png" />
+    <None Include="Resources\small-splash.png" />
+    <None Include="Resources\wallet.png" />
+    <None Include="Resources\right-arrow %281%29.png" />
+    <None Include="Resources\refresh %282%29.png" />
+    <None Include="Resources\home %283%29.png" />
+    <None Include="Resources\arrow.png" />
+    <None Include="Resources\home %282%29.png" />
+    <None Include="Resources\home %281%29.png" />
+    <None Include="Resources\reload.png" />
+    <None Include="Resources\refresh %281%29.png" />
+    <None Include="Resources\world-wide-web.png" />
+    <None Include="Resources\Your paragraph text.png" />
+    <None Include="Resources\document.png" />
+    <None Include="Resources\bill.png" />
+    <None Include="Resources\checklist.png" />
+    <None Include="Resources\health-check.png" />
+    <None Include="Resources\customer informatiuon.png" />
+    <None Include="Resources\passengerinfo.png" />
+    <None Include="Resources\cancellation.png" />
+    <None Include="Resources\releasing.png" />
+    <None Include="Resources\transaction2.png" />
+    <None Include="Resources\transaction.png" />
+    <None Include="Resources\customer info2.png" />
+    <None Include="Resources\customer info1.png" />
+    <None Include="Resources\customer info.png" />
+    <None Include="Resources\more %285%291.png" />
+    <None Include="Resources\more %281%29.png" />
+    <None Include="Resources\more %282%29.png" />
+    <None Include="Resources\more %283%29.png" />
+    <None Include="Resources\more %284%29.png" />
+    <None Include="Resources\more %285%29.png" />
+    <None Include="Resources\more.png" />
+    <None Include="Resources\share.png" />
+    <None Include="Resources\forward.png" />
+    <None Include="Resources\shortcut-script-app.png" />
+    <None Include="Resources\export.png" />
+    <None Include="Resources\3d-render-abstract-geometry-wallpaper-preview.jpg" />
+    <None Include="Resources\HD-wallpaper-blue-purple-tunnel-triangle-geometric-shapes-abstract.jpg" />
+    <None Include="Resources\HD-wallpaper-blue-purple-waves-shapes-gradient-abstract.jpg" />
+    <None Include="Resources\newww.png" />
+    <None Include="Resources\neww.png" />
+    <None Include="Resources\pass.png" />
+    <None Include="Resources\plane flight.png" />
+    <None Include="Resources\airplane.png" />
+    <None Include="Resources\barcode.png" />
+    <None Include="Resources\lines.png" />
+    <None Include="Resources\sample barcode.png" />
+    <None Include="Resources\info.png" />
+    <None Include="Resources\information1.png" />
+    <None Include="Resources\information.png" />
+    <None Include="Resources\bg2.jpg" />
+    <None Include="Resources\cancell.png" />
+    <None Include="Resources\check %281%29.png" />
+    <None Include="Resources\cross.png" />
+    <None Include="Resources\proceed3.png" />
+    <None Include="Resources\proceed2.png" />
+    <None Include="Resources\proceed.png" />
+    <None Include="Resources\release.png" />
+    <None Include="Resources\tkt.png" />
+    <None Include="Resources\reciept.png" />
+    <None Include="Resources\repnew1.png" />
+    <None Include="Resources\repnew.png" />
+    <None Include="Resources\repeatnew.png" />
+    <None Include="Resources\payicon.png" />
+    <None Include="Resources\dollar.png" />
+    <None Include="Resources\planetkt.png" />
+    <None Include="Resources\problem-solving.png" />
+    <None Include="Resources\check.png" />
+    <None Include="Resources\minus-button.png" />
+    <None Include="Resources\plus.png" />
+    <None Include="Resources\menu.png" />
+    <None Include="Resources\list.png" />
+    <None Include="Resources\logout.png" />
+    <None Include="Resources\search %281%29.png" />
+    <None Include="Resources\refresh1.png" />
+    <None Include="Resources\delete1.png" />
+    <None Include="Resources\add1.png" />
+    <None Include="Resources\plane %282%291.png" />
+    <None Include="Resources\home.png" />
+    <None Include="Resources\notes.png" />
+    <None Include="Resources\map.png" />
+    <None Include="Resources\plane %281%29.png" />
+    <None Include="Resources\plane %282%29.png" />
+    <None Include="Resources\ticket-flight.png" />
+    <None Include="Resources\plane %283%29.png" />
+    <None Include="Resources\travel.png" />
+    <None Include="Resources\airplane-flight.png" />
+    <None Include="Resources\plane-ticket1.png" />
+    <None Include="Resources\plane-ticket.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
