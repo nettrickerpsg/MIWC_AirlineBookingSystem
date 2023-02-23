@@ -24,15 +24,14 @@ Partial Class BuyTicket
     Private Sub InitializeComponent()
         Me.Panel1 = New System.Windows.Forms.Panel()
         Me.Panel7 = New System.Windows.Forms.Panel()
-        Me.btnbuytkt = New System.Windows.Forms.Button()
-        Me.dgvcus = New System.Windows.Forms.DataGridView()
-        Me.Panel3 = New System.Windows.Forms.Panel()
         Me.btnrefresh = New System.Windows.Forms.Button()
+        Me.btnbuytkt = New System.Windows.Forms.Button()
         Me.Label18 = New System.Windows.Forms.Label()
-        Me.btnupdate = New System.Windows.Forms.Button()
-        Me.Label17 = New System.Windows.Forms.Label()
         Me.Label16 = New System.Windows.Forms.Label()
+        Me.Label17 = New System.Windows.Forms.Label()
+        Me.btnupdate = New System.Windows.Forms.Button()
         Me.btnsave = New System.Windows.Forms.Button()
+        Me.Panel3 = New System.Windows.Forms.Panel()
         Me.Panel5 = New System.Windows.Forms.Panel()
         Me.txtresult = New System.Windows.Forms.TextBox()
         Me.Label14 = New System.Windows.Forms.Label()
@@ -68,23 +67,19 @@ Partial Class BuyTicket
         Me.Label19 = New System.Windows.Forms.Label()
         Me.Panel2 = New System.Windows.Forms.Panel()
         Me.PictureBox2 = New System.Windows.Forms.PictureBox()
-        Me.PictureBox1 = New System.Windows.Forms.PictureBox()
         Me.Label1 = New System.Windows.Forms.Label()
         Me.Panel1.SuspendLayout()
         Me.Panel7.SuspendLayout()
-        CType(Me.dgvcus, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.Panel5.SuspendLayout()
         Me.Panel6.SuspendLayout()
         Me.Panel4.SuspendLayout()
         Me.Panel2.SuspendLayout()
         CType(Me.PictureBox2, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
         'Panel1
         '
         Me.Panel1.Controls.Add(Me.Panel7)
-        Me.Panel1.Controls.Add(Me.dgvcus)
         Me.Panel1.Controls.Add(Me.Panel3)
         Me.Panel1.Controls.Add(Me.Panel5)
         Me.Panel1.Controls.Add(Me.Panel4)
@@ -104,38 +99,10 @@ Partial Class BuyTicket
         Me.Panel7.Controls.Add(Me.Label17)
         Me.Panel7.Controls.Add(Me.btnupdate)
         Me.Panel7.Controls.Add(Me.btnsave)
-        Me.Panel7.Location = New System.Drawing.Point(253, 570)
+        Me.Panel7.Location = New System.Drawing.Point(253, 358)
         Me.Panel7.Name = "Panel7"
         Me.Panel7.Size = New System.Drawing.Size(635, 46)
         Me.Panel7.TabIndex = 37
-        '
-        'btnbuytkt
-        '
-        Me.btnbuytkt.Font = New System.Drawing.Font("Century Gothic", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnbuytkt.Location = New System.Drawing.Point(478, 9)
-        Me.btnbuytkt.Name = "btnbuytkt"
-        Me.btnbuytkt.Size = New System.Drawing.Size(144, 27)
-        Me.btnbuytkt.TabIndex = 3
-        Me.btnbuytkt.Text = "BUY TICKET"
-        Me.btnbuytkt.UseVisualStyleBackColor = True
-        '
-        'dgvcus
-        '
-        Me.dgvcus.BackgroundColor = System.Drawing.Color.LightCyan
-        Me.dgvcus.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        Me.dgvcus.Location = New System.Drawing.Point(253, 358)
-        Me.dgvcus.Name = "dgvcus"
-        Me.dgvcus.ReadOnly = True
-        Me.dgvcus.Size = New System.Drawing.Size(635, 206)
-        Me.dgvcus.TabIndex = 5
-        '
-        'Panel3
-        '
-        Me.Panel3.BackColor = System.Drawing.Color.DarkSlateBlue
-        Me.Panel3.Location = New System.Drawing.Point(253, 342)
-        Me.Panel3.Name = "Panel3"
-        Me.Panel3.Size = New System.Drawing.Size(635, 10)
-        Me.Panel3.TabIndex = 4
         '
         'btnrefresh
         '
@@ -148,6 +115,16 @@ Partial Class BuyTicket
         Me.btnrefresh.TabIndex = 4
         Me.btnrefresh.UseVisualStyleBackColor = False
         '
+        'btnbuytkt
+        '
+        Me.btnbuytkt.Font = New System.Drawing.Font("Century Gothic", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnbuytkt.Location = New System.Drawing.Point(478, 9)
+        Me.btnbuytkt.Name = "btnbuytkt"
+        Me.btnbuytkt.Size = New System.Drawing.Size(144, 27)
+        Me.btnbuytkt.TabIndex = 3
+        Me.btnbuytkt.Text = "BUY TICKET"
+        Me.btnbuytkt.UseVisualStyleBackColor = True
+        '
         'Label18
         '
         Me.Label18.AutoSize = True
@@ -158,28 +135,6 @@ Partial Class BuyTicket
         Me.Label18.Size = New System.Drawing.Size(60, 16)
         Me.Label18.TabIndex = 36
         Me.Label18.Text = "REFRESH"
-        '
-        'btnupdate
-        '
-        Me.btnupdate.BackColor = System.Drawing.Color.SkyBlue
-        Me.btnupdate.BackgroundImage = Global.MI_KS_AirlineBookingSystem.My.Resources.Resources.edit
-        Me.btnupdate.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
-        Me.btnupdate.Location = New System.Drawing.Point(215, 9)
-        Me.btnupdate.Name = "btnupdate"
-        Me.btnupdate.Size = New System.Drawing.Size(30, 30)
-        Me.btnupdate.TabIndex = 35
-        Me.btnupdate.UseVisualStyleBackColor = False
-        '
-        'Label17
-        '
-        Me.Label17.AutoSize = True
-        Me.Label17.Font = New System.Drawing.Font("Century Gothic", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label17.ForeColor = System.Drawing.Color.White
-        Me.Label17.Location = New System.Drawing.Point(154, 16)
-        Me.Label17.Name = "Label17"
-        Me.Label17.Size = New System.Drawing.Size(55, 16)
-        Me.Label17.TabIndex = 34
-        Me.Label17.Text = "UPDATE"
         '
         'Label16
         '
@@ -192,6 +147,28 @@ Partial Class BuyTicket
         Me.Label16.TabIndex = 33
         Me.Label16.Text = "SAVE"
         '
+        'Label17
+        '
+        Me.Label17.AutoSize = True
+        Me.Label17.Font = New System.Drawing.Font("Century Gothic", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label17.ForeColor = System.Drawing.Color.White
+        Me.Label17.Location = New System.Drawing.Point(154, 16)
+        Me.Label17.Name = "Label17"
+        Me.Label17.Size = New System.Drawing.Size(55, 16)
+        Me.Label17.TabIndex = 34
+        Me.Label17.Text = "UPDATE"
+        '
+        'btnupdate
+        '
+        Me.btnupdate.BackColor = System.Drawing.Color.SkyBlue
+        Me.btnupdate.BackgroundImage = Global.MI_KS_AirlineBookingSystem.My.Resources.Resources.edit
+        Me.btnupdate.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnupdate.Location = New System.Drawing.Point(215, 9)
+        Me.btnupdate.Name = "btnupdate"
+        Me.btnupdate.Size = New System.Drawing.Size(30, 30)
+        Me.btnupdate.TabIndex = 35
+        Me.btnupdate.UseVisualStyleBackColor = False
+        '
         'btnsave
         '
         Me.btnsave.BackColor = System.Drawing.Color.SkyBlue
@@ -202,6 +179,14 @@ Partial Class BuyTicket
         Me.btnsave.Size = New System.Drawing.Size(30, 30)
         Me.btnsave.TabIndex = 2
         Me.btnsave.UseVisualStyleBackColor = False
+        '
+        'Panel3
+        '
+        Me.Panel3.BackColor = System.Drawing.Color.DarkSlateBlue
+        Me.Panel3.Location = New System.Drawing.Point(253, 342)
+        Me.Panel3.Name = "Panel3"
+        Me.Panel3.Size = New System.Drawing.Size(635, 10)
+        Me.Panel3.TabIndex = 4
         '
         'Panel5
         '
@@ -554,60 +539,48 @@ Partial Class BuyTicket
         '
         Me.Panel2.BackColor = System.Drawing.Color.Indigo
         Me.Panel2.Controls.Add(Me.PictureBox2)
-        Me.Panel2.Controls.Add(Me.PictureBox1)
         Me.Panel2.Controls.Add(Me.Label1)
         Me.Panel2.Location = New System.Drawing.Point(35, 58)
         Me.Panel2.Name = "Panel2"
-        Me.Panel2.Size = New System.Drawing.Size(209, 558)
+        Me.Panel2.Size = New System.Drawing.Size(209, 346)
         Me.Panel2.TabIndex = 0
         '
         'PictureBox2
         '
         Me.PictureBox2.Image = Global.MI_KS_AirlineBookingSystem.My.Resources.Resources.planetkt
-        Me.PictureBox2.Location = New System.Drawing.Point(13, 12)
+        Me.PictureBox2.Location = New System.Drawing.Point(47, 28)
         Me.PictureBox2.Name = "PictureBox2"
-        Me.PictureBox2.Size = New System.Drawing.Size(185, 370)
+        Me.PictureBox2.Size = New System.Drawing.Size(121, 228)
         Me.PictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
         Me.PictureBox2.TabIndex = 1
         Me.PictureBox2.TabStop = False
-        '
-        'PictureBox1
-        '
-        Me.PictureBox1.Image = Global.MI_KS_AirlineBookingSystem.My.Resources.Resources.plane_ticket
-        Me.PictureBox1.Location = New System.Drawing.Point(53, 394)
-        Me.PictureBox1.Name = "PictureBox1"
-        Me.PictureBox1.Size = New System.Drawing.Size(100, 100)
-        Me.PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
-        Me.PictureBox1.TabIndex = 1
-        Me.PictureBox1.TabStop = False
         '
         'Label1
         '
         Me.Label1.AutoSize = True
         Me.Label1.Font = New System.Drawing.Font("Century Gothic", 24.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label1.ForeColor = System.Drawing.Color.White
-        Me.Label1.Location = New System.Drawing.Point(15, 511)
+        Me.Label1.Location = New System.Drawing.Point(43, 284)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(182, 38)
+        Me.Label1.Size = New System.Drawing.Size(131, 38)
         Me.Label1.TabIndex = 2
-        Me.Label1.Text = "BUY TICKET"
+        Me.Label1.Text = "TICKETS"
         '
         'BuyTicket
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackColor = System.Drawing.Color.DodgerBlue
-        Me.ClientSize = New System.Drawing.Size(875, 582)
+        Me.ClientSize = New System.Drawing.Size(875, 368)
         Me.Controls.Add(Me.Panel1)
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow
         Me.MaximizeBox = False
         Me.Name = "BuyTicket"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
-        Me.Text = "MI_KS-AirlineBookingSystem (Buy Ticket)"
+        Me.Text = "MI_KS-AirlineBookingSystem (Tickets)"
         Me.Panel1.ResumeLayout(False)
         Me.Panel7.ResumeLayout(False)
         Me.Panel7.PerformLayout()
-        CType(Me.dgvcus, System.ComponentModel.ISupportInitialize).EndInit()
         Me.Panel5.ResumeLayout(False)
         Me.Panel5.PerformLayout()
         Me.Panel6.ResumeLayout(False)
@@ -617,7 +590,6 @@ Partial Class BuyTicket
         Me.Panel2.ResumeLayout(False)
         Me.Panel2.PerformLayout()
         CType(Me.PictureBox2, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
 
     End Sub
@@ -654,7 +626,6 @@ Partial Class BuyTicket
     Friend WithEvents Panel3 As System.Windows.Forms.Panel
     Friend WithEvents Label14 As System.Windows.Forms.Label
     Friend WithEvents cmbgender As System.Windows.Forms.ComboBox
-    Friend WithEvents dgvcus As System.Windows.Forms.DataGridView
     Friend WithEvents Label17 As System.Windows.Forms.Label
     Friend WithEvents Label16 As System.Windows.Forms.Label
     Friend WithEvents btnsave As System.Windows.Forms.Button
@@ -667,6 +638,5 @@ Partial Class BuyTicket
     Friend WithEvents txtresult As System.Windows.Forms.TextBox
     Friend WithEvents Panel7 As System.Windows.Forms.Panel
     Friend WithEvents btnbuytkt As System.Windows.Forms.Button
-    Friend WithEvents PictureBox1 As System.Windows.Forms.PictureBox
     Friend WithEvents PictureBox2 As System.Windows.Forms.PictureBox
 End Class

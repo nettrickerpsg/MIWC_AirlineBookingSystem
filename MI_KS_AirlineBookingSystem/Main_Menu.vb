@@ -127,13 +127,13 @@ Public Class Main_Menu
             PaymentRecords.Dispose()
             Login.Show()
         Else
-            
+
         End If
     End Sub
 
     Private Sub Main_Menu_FormClosing(sender As Object, e As FormClosingEventArgs) Handles MyBase.FormClosing
         Dim result As DialogResult = MessageBox.Show("Are you sure you want to exit?", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question)
-        
+
         If result = DialogResult.No Then
             e.Cancel = True
         Else
@@ -158,7 +158,7 @@ Public Class Main_Menu
             Login.Show()
         End If
 
-        
+
     End Sub
 
     Private Sub lblflight_Click(sender As Object, e As EventArgs) Handles lblflight.Click

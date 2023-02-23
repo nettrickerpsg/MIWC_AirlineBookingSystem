@@ -1512,8 +1512,9 @@
 
 
     Private Sub btnnew_Click(sender As Object, e As EventArgs) Handles btnnew.Click
-        If btnapprove.Enabled = False Then
-            Dim result As DialogResult = MessageBox.Show("Seats are already approved." & vbCrLf & "Are you sure you want to proceed?", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Warning)
+        If btnapprove.Enabled = False And btntkt.Enabled = False Then
+            Dim result As DialogResult = MessageBox.Show("Seats are already approved." & vbCrLf & "Are you sure you want to close this window?" &
+                                                         vbCrLf & "" & vbCrLf & "Warning: This action is cannot be undone", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Warning)
             If result = DialogResult.Yes Then
                 reloadall()
             End If
@@ -1680,8 +1681,9 @@
 
     
     Private Sub transaction_FormClosing(sender As Object, e As FormClosingEventArgs) Handles MyBase.FormClosing
-        If btnapprove.Enabled = False Then
-            Dim result As DialogResult = MessageBox.Show("Seats are already approved." & vbCrLf & "Are you sure you want to close this window?", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Warning)
+        If btnapprove.Enabled = False And btntkt.Enabled = False Then
+            Dim result As DialogResult = MessageBox.Show("Seats are already approved." & vbCrLf & "Are you sure you want to close this window?" &
+                                                         vbCrLf & "" & vbCrLf & "Warning: This action is cannot be undone", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Warning)
             If result = DialogResult.No Then
                 e.Cancel = True
             Else

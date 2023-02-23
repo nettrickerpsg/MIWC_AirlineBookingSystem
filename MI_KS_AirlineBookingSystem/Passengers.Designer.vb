@@ -23,6 +23,8 @@ Partial Class Passengers
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Me.Panel1 = New System.Windows.Forms.Panel()
+        Me.txttktres = New System.Windows.Forms.TextBox()
+        Me.txtresult = New System.Windows.Forms.TextBox()
         Me.Panel2 = New System.Windows.Forms.Panel()
         Me.picnotfound = New System.Windows.Forms.PictureBox()
         Me.picfound = New System.Windows.Forms.PictureBox()
@@ -30,9 +32,7 @@ Partial Class Passengers
         Me.Label2 = New System.Windows.Forms.Label()
         Me.Label1 = New System.Windows.Forms.Label()
         Me.txtpassres = New System.Windows.Forms.TextBox()
-        Me.txttktres = New System.Windows.Forms.TextBox()
         Me.Panel5 = New System.Windows.Forms.Panel()
-        Me.txtresult = New System.Windows.Forms.TextBox()
         Me.Label14 = New System.Windows.Forms.Label()
         Me.cmbgender = New System.Windows.Forms.ComboBox()
         Me.Panel6 = New System.Windows.Forms.Panel()
@@ -55,7 +55,6 @@ Partial Class Passengers
         Me.txtmid = New System.Windows.Forms.TextBox()
         Me.txtfirst = New System.Windows.Forms.TextBox()
         Me.txtsur = New System.Windows.Forms.TextBox()
-        Me.dgvpass = New System.Windows.Forms.DataGridView()
         Me.Panel3 = New System.Windows.Forms.Panel()
         Me.btnrefresh = New System.Windows.Forms.Button()
         Me.Label18 = New System.Windows.Forms.Label()
@@ -64,7 +63,6 @@ Partial Class Passengers
         Me.Label16 = New System.Windows.Forms.Label()
         Me.btnsave = New System.Windows.Forms.Button()
         Me.Label19 = New System.Windows.Forms.Label()
-        Me.Panel4 = New System.Windows.Forms.Panel()
         Me.btnsearch = New System.Windows.Forms.Button()
         Me.txtsearch = New System.Windows.Forms.TextBox()
         Me.Panel1.SuspendLayout()
@@ -73,22 +71,39 @@ Partial Class Passengers
         CType(Me.picfound, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.Panel5.SuspendLayout()
         Me.Panel6.SuspendLayout()
-        CType(Me.dgvpass, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.Panel3.SuspendLayout()
-        Me.Panel4.SuspendLayout()
         Me.SuspendLayout()
         '
         'Panel1
         '
+        Me.Panel1.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.Panel1.BackColor = System.Drawing.Color.DarkOrchid
         Me.Panel1.Controls.Add(Me.txttktres)
         Me.Panel1.Controls.Add(Me.txtresult)
         Me.Panel1.Controls.Add(Me.Panel2)
         Me.Panel1.Controls.Add(Me.Label1)
-        Me.Panel1.Location = New System.Drawing.Point(-4, -1)
+        Me.Panel1.Location = New System.Drawing.Point(-405, -1)
         Me.Panel1.Name = "Panel1"
         Me.Panel1.Size = New System.Drawing.Size(1065, 62)
         Me.Panel1.TabIndex = 0
+        '
+        'txttktres
+        '
+        Me.txttktres.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txttktres.Location = New System.Drawing.Point(739, 61)
+        Me.txttktres.Name = "txttktres"
+        Me.txttktres.Size = New System.Drawing.Size(30, 22)
+        Me.txttktres.TabIndex = 39
+        Me.txttktres.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'txtresult
+        '
+        Me.txtresult.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtresult.Location = New System.Drawing.Point(561, 65)
+        Me.txtresult.Name = "txtresult"
+        Me.txtresult.Size = New System.Drawing.Size(30, 22)
+        Me.txtresult.TabIndex = 37
+        Me.txtresult.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
         '
         'Panel2
         '
@@ -151,7 +166,7 @@ Partial Class Passengers
         Me.Label1.BackColor = System.Drawing.Color.Transparent
         Me.Label1.Font = New System.Drawing.Font("Century Gothic", 26.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label1.ForeColor = System.Drawing.Color.Linen
-        Me.Label1.Location = New System.Drawing.Point(10, 10)
+        Me.Label1.Location = New System.Drawing.Point(405, 10)
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(378, 41)
         Me.Label1.TabIndex = 30
@@ -166,17 +181,9 @@ Partial Class Passengers
         Me.txtpassres.TabIndex = 40
         Me.txtpassres.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
         '
-        'txttktres
-        '
-        Me.txttktres.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txttktres.Location = New System.Drawing.Point(739, 61)
-        Me.txttktres.Name = "txttktres"
-        Me.txttktres.Size = New System.Drawing.Size(30, 22)
-        Me.txttktres.TabIndex = 39
-        Me.txttktres.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
-        '
         'Panel5
         '
+        Me.Panel5.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.Panel5.BackColor = System.Drawing.Color.LightCyan
         Me.Panel5.Controls.Add(Me.txtpassres)
         Me.Panel5.Controls.Add(Me.Label14)
@@ -199,19 +206,10 @@ Partial Class Passengers
         Me.Panel5.Controls.Add(Me.txtmid)
         Me.Panel5.Controls.Add(Me.txtfirst)
         Me.Panel5.Controls.Add(Me.txtsur)
-        Me.Panel5.Location = New System.Drawing.Point(408, 70)
+        Me.Panel5.Location = New System.Drawing.Point(7, 70)
         Me.Panel5.Name = "Panel5"
         Me.Panel5.Size = New System.Drawing.Size(635, 256)
         Me.Panel5.TabIndex = 3
-        '
-        'txtresult
-        '
-        Me.txtresult.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtresult.Location = New System.Drawing.Point(561, 65)
-        Me.txtresult.Name = "txtresult"
-        Me.txtresult.Size = New System.Drawing.Size(30, 22)
-        Me.txtresult.TabIndex = 37
-        Me.txtresult.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
         '
         'Label14
         '
@@ -426,26 +424,20 @@ Partial Class Passengers
         Me.txtsur.TabIndex = 2
         Me.txtsur.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
         '
-        'dgvpass
-        '
-        Me.dgvpass.BackgroundColor = System.Drawing.Color.LightCyan
-        Me.dgvpass.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        Me.dgvpass.Location = New System.Drawing.Point(10, 68)
-        Me.dgvpass.Name = "dgvpass"
-        Me.dgvpass.ReadOnly = True
-        Me.dgvpass.Size = New System.Drawing.Size(392, 258)
-        Me.dgvpass.TabIndex = 6
-        '
         'Panel3
         '
+        Me.Panel3.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.Panel3.BackColor = System.Drawing.Color.DarkSlateBlue
+        Me.Panel3.Controls.Add(Me.btnsearch)
         Me.Panel3.Controls.Add(Me.btnrefresh)
+        Me.Panel3.Controls.Add(Me.txtsearch)
         Me.Panel3.Controls.Add(Me.Label18)
+        Me.Panel3.Controls.Add(Me.Label19)
         Me.Panel3.Controls.Add(Me.btnupdate)
         Me.Panel3.Controls.Add(Me.Label17)
         Me.Panel3.Controls.Add(Me.Label16)
         Me.Panel3.Controls.Add(Me.btnsave)
-        Me.Panel3.Location = New System.Drawing.Point(408, 332)
+        Me.Panel3.Location = New System.Drawing.Point(7, 332)
         Me.Panel3.Name = "Panel3"
         Me.Panel3.Size = New System.Drawing.Size(635, 46)
         Me.Panel3.TabIndex = 7
@@ -521,29 +513,18 @@ Partial Class Passengers
         Me.Label19.AutoSize = True
         Me.Label19.Font = New System.Drawing.Font("Century Gothic", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label19.ForeColor = System.Drawing.Color.White
-        Me.Label19.Location = New System.Drawing.Point(63, 15)
+        Me.Label19.Location = New System.Drawing.Point(22, 15)
         Me.Label19.Name = "Label19"
         Me.Label19.Size = New System.Drawing.Size(103, 16)
         Me.Label19.TabIndex = 38
         Me.Label19.Text = "Search PNR ID:"
-        '
-        'Panel4
-        '
-        Me.Panel4.BackColor = System.Drawing.Color.DarkSlateBlue
-        Me.Panel4.Controls.Add(Me.btnsearch)
-        Me.Panel4.Controls.Add(Me.txtsearch)
-        Me.Panel4.Controls.Add(Me.Label19)
-        Me.Panel4.Location = New System.Drawing.Point(10, 332)
-        Me.Panel4.Name = "Panel4"
-        Me.Panel4.Size = New System.Drawing.Size(392, 46)
-        Me.Panel4.TabIndex = 37
         '
         'btnsearch
         '
         Me.btnsearch.BackColor = System.Drawing.Color.Gold
         Me.btnsearch.BackgroundImage = Global.MI_KS_AirlineBookingSystem.My.Resources.Resources.search
         Me.btnsearch.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
-        Me.btnsearch.Location = New System.Drawing.Point(327, 12)
+        Me.btnsearch.Location = New System.Drawing.Point(226, 12)
         Me.btnsearch.Name = "btnsearch"
         Me.btnsearch.Size = New System.Drawing.Size(22, 23)
         Me.btnsearch.TabIndex = 40
@@ -552,9 +533,9 @@ Partial Class Passengers
         'txtsearch
         '
         Me.txtsearch.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtsearch.Location = New System.Drawing.Point(172, 12)
+        Me.txtsearch.Location = New System.Drawing.Point(128, 12)
         Me.txtsearch.Name = "txtsearch"
-        Me.txtsearch.Size = New System.Drawing.Size(149, 22)
+        Me.txtsearch.Size = New System.Drawing.Size(92, 22)
         Me.txtsearch.TabIndex = 39
         Me.txtsearch.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
         '
@@ -563,10 +544,8 @@ Partial Class Passengers
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackColor = System.Drawing.Color.Indigo
-        Me.ClientSize = New System.Drawing.Size(1051, 386)
-        Me.Controls.Add(Me.Panel4)
+        Me.ClientSize = New System.Drawing.Size(650, 386)
         Me.Controls.Add(Me.Panel3)
-        Me.Controls.Add(Me.dgvpass)
         Me.Controls.Add(Me.Panel5)
         Me.Controls.Add(Me.Panel1)
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow
@@ -584,11 +563,8 @@ Partial Class Passengers
         Me.Panel5.PerformLayout()
         Me.Panel6.ResumeLayout(False)
         Me.Panel6.PerformLayout()
-        CType(Me.dgvpass, System.ComponentModel.ISupportInitialize).EndInit()
         Me.Panel3.ResumeLayout(False)
         Me.Panel3.PerformLayout()
-        Me.Panel4.ResumeLayout(False)
-        Me.Panel4.PerformLayout()
         Me.ResumeLayout(False)
 
     End Sub
@@ -621,7 +597,6 @@ Partial Class Passengers
     Friend WithEvents Panel2 As System.Windows.Forms.Panel
     Friend WithEvents txttktid As System.Windows.Forms.TextBox
     Friend WithEvents Label2 As System.Windows.Forms.Label
-    Friend WithEvents dgvpass As System.Windows.Forms.DataGridView
     Friend WithEvents Panel3 As System.Windows.Forms.Panel
     Friend WithEvents btnrefresh As System.Windows.Forms.Button
     Friend WithEvents Label18 As System.Windows.Forms.Label
@@ -630,7 +605,6 @@ Partial Class Passengers
     Friend WithEvents Label16 As System.Windows.Forms.Label
     Friend WithEvents btnsave As System.Windows.Forms.Button
     Friend WithEvents Label19 As System.Windows.Forms.Label
-    Friend WithEvents Panel4 As System.Windows.Forms.Panel
     Friend WithEvents txtsearch As System.Windows.Forms.TextBox
     Friend WithEvents btnsearch As System.Windows.Forms.Button
     Friend WithEvents picfound As System.Windows.Forms.PictureBox

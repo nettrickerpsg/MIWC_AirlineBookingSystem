@@ -16,7 +16,7 @@
         txtcount.Clear()
         cmbgender.SelectedItem = "Select"
         autocusID()
-        loadCUstable()
+
     End Sub
 
     Public Sub autocusID()
@@ -72,7 +72,7 @@
                     command.ExecuteNonQuery()
                     MsgBox("Customer Record Successfully Recorded")
                     conn.Close()
-                    loadCUstable()
+
                     reload()
                     'Clear 
 
@@ -86,35 +86,19 @@
         End If
 
 
-       
+
     End Sub
 
     Private Sub BuyTicket_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         cmbgender.DropDownStyle = ComboBoxStyle.DropDownList
         autocusID()
-        loadCUstable()
+
         txtresult.Visible = False
 
     End Sub
 
 
-    Sub loadCUstable()
-        Opencon()
-        Try
 
-            command.Connection = conn
-            command.CommandText = "SELECT * FROM tblcustomer"
-            adapt.SelectCommand = command
-            tblcus.Clear()
-            adapt.Fill(tblcus)
-            dgvcus.DataSource = tblcus
-            conn.Close()
-
-        Catch ex As Exception
-            MsgBox(ex.ToString)
-            conn.Close()
-        End Try
-    End Sub
 
     Private Sub btnupdate_Click(sender As Object, e As EventArgs) Handles btnupdate.Click
         If txtcusid.Text = txtresult.Text Then
@@ -138,20 +122,7 @@
                         'execute query and non query
                         command.ExecuteNonQuery()
                         MsgBox("Customer Record Successfully Updated")
-                        Try
 
-                            command.Connection = conn
-                            command.CommandText = "SELECT * FROM tblcustomer WHERE CUS_ID='" & txtresult.Text & "'"
-                            adapt.SelectCommand = command
-                            tblcus.Clear()
-                            adapt.Fill(tblcus)
-                            dgvcus.DataSource = tblcus
-
-
-                        Catch ex As Exception
-                            MsgBox(ex.ToString)
-                            conn.Close()
-                        End Try
                         conn.Close()
 
                         transaction.updatedcusinfo()
@@ -166,7 +137,7 @@
                 End If
             End If
 
-           
+
         Else
             MsgBox("Error Update: Customer  Database Records Missing")
             conn.Close()
@@ -201,20 +172,6 @@
                 'clear bind
                 txtresult.DataBindings.Clear()
 
-                Try
-
-                    command.Connection = conn
-                    command.CommandText = "SELECT * FROM tblcustomer WHERE CUS_ID='" & txtsearch.Text & "'"
-                    adapt.SelectCommand = command
-                    tblcus.Clear()
-                    adapt.Fill(tblcus)
-                    dgvcus.DataSource = tblcus
-
-
-                Catch ex As Exception
-                    MsgBox(ex.ToString)
-                    conn.Close()
-                End Try
 
                 If txtresult.Text = "" Then
                     MsgBox("No Record Found")
@@ -275,9 +232,10 @@
 
     Private Sub btnbuytkt_Click(sender As Object, e As EventArgs) Handles btnbuytkt.Click
         transaction.Show()
+        transaction.BringToFront()
     End Sub
 
-    Private Sub dgvcus_ColumnAdded(sender As Object, e As DataGridViewColumnEventArgs) Handles dgvcus.ColumnAdded
+    Private Sub dgvcus_ColumnAdded(sender As Object, e As DataGridViewColumnEventArgs)
         e.Column.SortMode = DataGridViewColumnSortMode.NotSortable
     End Sub
 

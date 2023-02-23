@@ -3,10 +3,8 @@
     Private Sub Passengers_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         cmbgender.DropDownStyle = ComboBoxStyle.DropDownList
         autopnrID()
-        loadpastable()
-        'txtresult.Visible = False
-        ' txttktres.Visible = False
-        'txtpassres.Visible = False
+
+     
 
     End Sub
 
@@ -41,23 +39,7 @@
         End Try
     End Sub
 
-    Sub loadpastable()
-        Opencon()
-        Try
-
-            command.Connection = conn
-            command.CommandText = "SELECT * FROM tblpassenger"
-            adapt.SelectCommand = command
-            tblpass.Clear()
-            adapt.Fill(tblpass)
-            dgvpass.DataSource = tblpass
-            conn.Close()
-
-        Catch ex As Exception
-            MsgBox(ex.ToString)
-            conn.Close()
-        End Try
-    End Sub
+    
 
     Sub reload()
 
@@ -77,7 +59,7 @@
         txtcount.Clear()
         cmbgender.SelectedItem = "Select"
         autopnrID()
-        loadpastable()
+
     End Sub
 
     Private Sub txttktid_TextChanged(sender As Object, e As EventArgs) Handles txttktid.TextChanged
@@ -153,7 +135,7 @@
                         txttktid.Enabled = False
                         MsgBox("Passenger Successfully Recorded")
                         conn.Close()
-                        loadpastable()
+
 
                         'Clear 
 
@@ -197,20 +179,6 @@
                 'clear bind
                 txtresult.DataBindings.Clear()
 
-                Try
-
-                    command.Connection = conn
-                    command.CommandText = "SELECT * FROM tblpassenger WHERE PNR_ID='" & txtsearch.Text & "'"
-                    adapt.SelectCommand = command
-                    tblpass.Clear()
-                    adapt.Fill(tblpass)
-                    dgvpass.DataSource = tblpass
-
-
-                Catch ex As Exception
-                    MsgBox(ex.ToString)
-                    conn.Close()
-                End Try
 
                 If txtresult.Text = "" Then
                     MsgBox("No Record Found")
@@ -299,20 +267,7 @@
                         'execute query and non query
                         command.ExecuteNonQuery()
                         MsgBox("Passenger Successfully Updated")
-                        Try
-
-                            command.Connection = conn
-                            command.CommandText = "SELECT * FROM tblpassenger WHERE PNR_ID='" & txtpassid.Text & "'"
-                            adapt.SelectCommand = command
-                            tblpass.Clear()
-                            adapt.Fill(tblpass)
-                            dgvpass.DataSource = tblpass
-
-
-                        Catch ex As Exception
-                            MsgBox(ex.ToString)
-                            conn.Close()
-                        End Try
+                        
                         conn.Close()
 
                     Catch ex As Exception

@@ -292,11 +292,11 @@ Partial Class Main_Menu
         Me.lblbuytkt.BackColor = System.Drawing.Color.Transparent
         Me.lblbuytkt.Font = New System.Drawing.Font("Century Gothic", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lblbuytkt.ForeColor = System.Drawing.Color.White
-        Me.lblbuytkt.Location = New System.Drawing.Point(120, 18)
+        Me.lblbuytkt.Location = New System.Drawing.Point(142, 18)
         Me.lblbuytkt.Name = "lblbuytkt"
-        Me.lblbuytkt.Size = New System.Drawing.Size(74, 16)
+        Me.lblbuytkt.Size = New System.Drawing.Size(52, 16)
         Me.lblbuytkt.TabIndex = 26
-        Me.lblbuytkt.Text = "Buy Ticket"
+        Me.lblbuytkt.Text = "Tickets"
         '
         'pl1
         '

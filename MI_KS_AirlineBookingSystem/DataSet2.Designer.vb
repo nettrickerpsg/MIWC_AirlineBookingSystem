@@ -455,7 +455,7 @@ Partial Public Class DataSet2
 
         <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(), _
          Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "4.0.0.0")> _
-        Public Overloads Function AdddtSalesReportRow(ByVal Invoice_Number As String, ByVal Purpose As String, ByVal Date_Time As String, ByVal Flight_ID As String, ByVal BCT As String, ByVal ECT As String, ByVal Mode_of_Payment As String, ByVal TOTAL As Decimal, ByVal CASHIER As String, ByVal Payment_ID As String) As dtSalesReportRow
+        Public Overloads Function AdddtSalesReportRow(ByVal Invoice_Number As String, ByVal Purpose As String, ByVal Date_Time As String, ByVal Flight_ID As String, ByVal BCT As Integer, ByVal ECT As Integer, ByVal Mode_of_Payment As String, ByVal TOTAL As Decimal, ByVal CASHIER As String, ByVal Payment_ID As String) As dtSalesReportRow
             Dim rowdtSalesReportRow As dtSalesReportRow = CType(Me.NewRow, dtSalesReportRow)
             Dim columnValuesArray() As Object = New Object() {Invoice_Number, Purpose, Date_Time, Flight_ID, BCT, ECT, Mode_of_Payment, TOTAL, CASHIER, Payment_ID}
             rowdtSalesReportRow.ItemArray = columnValuesArray
@@ -503,9 +503,9 @@ Partial Public Class DataSet2
             MyBase.Columns.Add(Me.columnDate_Time)
             Me.columnFlight_ID = New Global.System.Data.DataColumn("Flight_ID", GetType(String), Nothing, Global.System.Data.MappingType.Element)
             MyBase.Columns.Add(Me.columnFlight_ID)
-            Me.columnBCT = New Global.System.Data.DataColumn("BCT", GetType(String), Nothing, Global.System.Data.MappingType.Element)
+            Me.columnBCT = New Global.System.Data.DataColumn("BCT", GetType(Integer), Nothing, Global.System.Data.MappingType.Element)
             MyBase.Columns.Add(Me.columnBCT)
-            Me.columnECT = New Global.System.Data.DataColumn("ECT", GetType(String), Nothing, Global.System.Data.MappingType.Element)
+            Me.columnECT = New Global.System.Data.DataColumn("ECT", GetType(Integer), Nothing, Global.System.Data.MappingType.Element)
             MyBase.Columns.Add(Me.columnECT)
             Me.columnMode_of_Payment = New Global.System.Data.DataColumn("Mode_of_Payment", GetType(String), Nothing, Global.System.Data.MappingType.Element)
             MyBase.Columns.Add(Me.columnMode_of_Payment)
@@ -721,30 +721,30 @@ Partial Public Class DataSet2
 
         <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(), _
          Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "4.0.0.0")> _
-        Public Property BCT() As String
+        Public Property BCT() As Integer
             Get
                 Try
-                    Return CType(Me(Me.tabledtSalesReport.BCTColumn), String)
+                    Return CType(Me(Me.tabledtSalesReport.BCTColumn), Integer)
                 Catch e As Global.System.InvalidCastException
                     Throw New Global.System.Data.StrongTypingException("The value for column 'BCT' in table 'dtSalesReport' is DBNull.", e)
                 End Try
             End Get
-            Set(value As String)
+            Set(value As Integer)
                 Me(Me.tabledtSalesReport.BCTColumn) = value
             End Set
         End Property
 
         <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(), _
          Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "4.0.0.0")> _
-        Public Property ECT() As String
+        Public Property ECT() As Integer
             Get
                 Try
-                    Return CType(Me(Me.tabledtSalesReport.ECTColumn), String)
+                    Return CType(Me(Me.tabledtSalesReport.ECTColumn), Integer)
                 Catch e As Global.System.InvalidCastException
                     Throw New Global.System.Data.StrongTypingException("The value for column 'ECT' in table 'dtSalesReport' is DBNull.", e)
                 End Try
             End Get
-            Set(value As String)
+            Set(value As Integer)
                 Me(Me.tabledtSalesReport.ECTColumn) = value
             End Set
         End Property
